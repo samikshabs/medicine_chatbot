@@ -24,7 +24,7 @@
       if (!res.ok) throw new Error(data.detail || "Signup failed");
       
       setIsSignedIn(true);
-      navigate("/userform");
+      navigate("/home");
     } catch (err) {
       alert("Signup error: " + err.message);  // now shows "Email already registered"
     }

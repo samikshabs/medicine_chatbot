@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
-import { useNavigate, Link, useLocation } from 'react-router-dom';
-import { Menu, X } from 'lucide-react';
+import React, { useState } from "react";
+import { useNavigate, Link, useLocation } from "react-router-dom";
+import { Menu, X } from "lucide-react";
 
 function Navbar() {
   const [open, setOpen] = useState(false);
@@ -9,16 +9,14 @@ function Navbar() {
 
   const toggleMenu = () => setOpen(!open);
 
-  // In Navbar.jsx
-const handleSignOut = () => {
-    localStorage.removeItem("user_id"); // 💡 Important: Clear the ID
-    // You'd ideally also call a global setIsSignedIn(false) here,
-    // but based on your current setup, clearing the ID is the minimum.
+  const handleSignOut = () => {
+    localStorage.removeItem("user_id");
     navigate("/signin");
-};
+  };
+
   const linkClasses = (path) =>
     `block p-2 rounded hover:bg-gray-100 dark:hover:bg-gray-600 ${
-      location.pathname === path ? ' dark:bg-blue-800 font-semibold' : ''
+      location.pathname === path ? " dark:bg-blue-800 font-semibold" : ""
     }`;
 
   return (
@@ -32,11 +30,17 @@ const handleSignOut = () => {
 
       {open && (
         <div className="absolute top-16 right-0 bg-white dark:bg-gray-700 shadow-lg rounded-lg p-4 space-y-2 text-black dark:text-white w-48">
-          <Link to="/userform" className={linkClasses('/userform')}>
+          <Link to="/" className={linkClasses("/")}>
+            Home
+          </Link>
+          <Link to="/userform" className={linkClasses("/userform")}>
             User Form
           </Link>
-          <Link to="/chatbot" className={linkClasses('/chatbot')}>
+          <Link to="/chatbot" className={linkClasses("/chatbot")}>
             Chatbot
+          </Link>
+          <Link to="/ocr" className={linkClasses("/ocr")}>
+            OCR Scanner
           </Link>
           <button
             onClick={handleSignOut}

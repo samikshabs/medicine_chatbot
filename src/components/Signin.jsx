@@ -37,7 +37,7 @@ function Signin({ setIsSignedIn }) {
       // Only save user ID and redirect on success
       localStorage.setItem("user_id", data.user_id);
       setIsSignedIn(true);
-      navigate("/userform");
+      navigate("/home");
     } catch (err) {
       console.error("Sign-in network error:", err);
       setError("A network error occurred. Please check the server connection.");
