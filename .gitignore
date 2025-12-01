@@ -65,3 +65,9 @@ Thumbs.db
 # build/
 # release/
 # output/
+########################################
+# 6. Local Chroma vector database
+########################################
+
+chromadb/
+chromadb/**
