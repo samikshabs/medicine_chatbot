@@ -1,50 +1,67 @@
-------------------------------------
+########################################
+# 1. Node / Vite / React Dependencies & Build Outputs
+########################################
 
-1. Node/Vite/React Dependencies and Build Outputs
+# Node module folders (HUGE dependency libraries)
+node_modules/
 
-------------------------------------
+# Vite build output directory
+dist/
 
-Node module folders (the huge dependency libraries)
-
-/node_modules
-
-Vite build output directory
-
-/dist
-
-Vite cache directory
-
+# Vite cache directory
 .vite/
 
-------------------------------------
 
-2. Python Virtual Environment and Cache
+########################################
+# 2. Python Virtual Environment and Cache
+########################################
 
-------------------------------------
+# Virtual environment folders
+venv/
+env/
 
-Virtual environment directory (common names)
-
-/venv
-/env
-
-Python cache files
-
-pycache/
+# Python cache files
+__pycache__/
 *.pyc
+*.pyo
+*.pyd
 
-------------------------------------
 
-3. Development Environment Files and Secrets
+########################################
+# 3. Development Environment Files and Secrets
+########################################
 
-------------------------------------
-
-Local environment variables and secrets (NEVER COMMIT THESE)
-
+# Local environment variables and secrets
 .env
 .env.local
 
-Editor settings and temporary files
-
+# Editor / IDE settings and temporary files
 .vscode/
 .idea/
+*.swp
 *~
+.DS_Store
+
+########################################
+# 4. Logs, Backups & Temporary Files (Common)
+########################################
+
+# Log files
+*.log
+
+# Backup files
+*.bak
+*.tmp
+*.temp
+
+# OS generated files
+Thumbs.db
+
+
+########################################
+# 5. Optional: Build/Deployment Artifacts (if present)
+########################################
+# Uncomment if backend archives/deploy bundles are generated
+# build/
+# release/
+# output/
